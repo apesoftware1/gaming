@@ -11,7 +11,6 @@ const NAV_ITEMS = [
   { name: 'Pricing', href: '/#pricing', id: 'pricing' },
   { name: 'Tournaments', href: '/#tournaments', id: 'tournaments' },
   { name: 'Gallery', href: '/#gallery', id: 'gallery' },
-  { name: 'Snacks', href: '/#menu', id: 'menu' },
   { name: 'Contact', href: '/#contact', id: 'contact' },
 ];
 
@@ -67,7 +66,7 @@ export const Navbar = ({
             : 'bg-gradient-to-b from-black/90 via-black/50 to-transparent py-4 sm:py-5'
         }`}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 flex items-center justify-between gap-2 sm:gap-4">
           <BrandLogo onGoHome={onGoHome} />
           <DesktopNav
             navItems={NAV_ITEMS}

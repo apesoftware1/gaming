@@ -16,11 +16,11 @@ export const NavbarActions = ({ onOpenBooking, onOpenMobileMenu, onOpenAuth }) =
       </button>
     </div>
 
-    {/* Mobile Hamburger — single control; booking and sign-in live in the drawer */}
+    {/* Mobile Hamburger — single, high-contrast control so it is visible on every phone */}
     <button
       onClick={onOpenMobileMenu}
       aria-label="Open menu"
-      className="lg:hidden p-2.5 rounded-xl bg-[#171717] border border-white/10 text-gray-200 hover:text-white hover:border-[#E10600] transition-colors shrink-0"
+      className="lg:hidden inline-flex items-center justify-center h-11 w-11 shrink-0 rounded-xl bg-[#E10600] text-white shadow-[0_0_15px_rgba(225,6,0,0.5)] active:scale-95 transition-transform"
     >
       <Menu className="w-6 h-6" />
     </button>

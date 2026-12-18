@@ -9,7 +9,7 @@ const NAV_LINKS = [
   { name: 'Pricing', href: '/#pricing', icon: Calendar },
   { name: 'Tournaments', href: '/#tournaments', icon: Trophy },
   { name: 'Gallery', href: '/#gallery', icon: Monitor },
-  { name: 'Snacks & Drinks', href: '/#menu', icon: Coffee },
+  { name: 'Gamer Fuel', href: '/#menu', icon: Coffee },
   { name: 'Contact & Map', href: '/#contact', icon: MapPin },
 ];
 

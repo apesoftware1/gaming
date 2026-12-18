@@ -7,7 +7,7 @@ export const MenuSectionHeader = () => (
       <span>IN-HOUSE CAFÉ</span>
     </div>
     <h2 className="font-heading font-black text-3xl sm:text-4xl md:text-5xl text-white uppercase tracking-tight">
-      SNACKS & <span className="text-[#E10600] text-glow-red">DRINKS</span>
+      GAMER <span className="text-[#E10600] text-glow-red">FUEL</span>
     </h2>
     <p className="text-gray-400 text-sm sm:text-base leading-relaxed">
       Stay hydrated and energised. Browse the live café menu and add snacks and drinks to your order — collect at the counter, or have it delivered to your station when you have an active booking.
