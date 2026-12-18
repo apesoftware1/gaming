@@ -1,12 +1,10 @@
-import { Calendar } from 'lucide-react';
+import { DateField } from '../ui/DateField';
 import { formatDurationLabel } from '../../lib/booking/bookingTime';
 
-const FIELD_CLASS_NAME =
-  'w-full bg-black/60 border border-white/10 rounded-xl pl-10 pr-4 py-2.5 text-xs text-white focus:border-[#E10600] focus:outline-none';
-
 /**
- * Date and session-length controls. Durations are supplied by the caller from the
- * station's own min/max booking window, so no option here is hardcoded.
+ * Date and session-length controls. The date always comes from the calendar dropdown (no
+ * typing), and durations are supplied by the caller from the station's own min/max booking
+ * window, so no option here is hardcoded.
  */
 export const SessionTimingFields = ({
   date,
@@ -17,21 +15,13 @@ export const SessionTimingFields = ({
   onDurationChange,
 }) => (
   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-    <div>
-      <label className="block text-[10px] font-heading font-bold text-gray-400 uppercase tracking-wider mb-1">
-        DATE OF SESSION *
-      </label>
-      <div className="relative">
-        <Calendar className="absolute left-3 top-3 w-4 h-4 text-gray-400" />
-        <input
-          type="date"
-          value={date}
-          min={minDate}
-          onChange={(event) => onDateChange(event.target.value)}
-          className={FIELD_CLASS_NAME}
-        />
-      </div>
-    </div>
+    <DateField
+      label="DATE OF SESSION *"
+      name="sessionDate"
+      value={date}
+      min={minDate}
+      onChange={(event) => onDateChange(event.target.value)}
+    />
 
     <div>
       <label className="block text-[10px] font-heading font-bold text-gray-400 uppercase tracking-wider mb-1">
