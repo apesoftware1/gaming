@@ -3,20 +3,20 @@ import { X, Phone, MapPin, Calendar, Clock, Trophy, Coffee, Monitor } from 'luci
 import { MobileAccountLinks } from './MobileAccountLinks';
 
 const NAV_LINKS = [
-  { name: 'Home', href: '#hero', icon: Monitor },
-  { name: 'Why Choose Us', href: '#why-us', icon: Clock },
-  { name: 'Gaming Stations', href: '#stations', icon: Monitor },
-  { name: 'Pricing', href: '#pricing', icon: Calendar },
-  { name: 'Tournaments', href: '#tournaments', icon: Trophy },
-  { name: 'Gallery', href: '#gallery', icon: Monitor },
-  { name: 'Snacks & Drinks', href: '#menu', icon: Coffee },
-  { name: 'Contact & Map', href: '#contact', icon: MapPin },
+  { name: 'Home', href: '/#hero', icon: Monitor },
+  { name: 'Why Choose Us', href: '/#why-us', icon: Clock },
+  { name: 'Gaming Stations', href: '/#stations', icon: Monitor },
+  { name: 'Pricing', href: '/#pricing', icon: Calendar },
+  { name: 'Tournaments', href: '/#tournaments', icon: Trophy },
+  { name: 'Gallery', href: '/#gallery', icon: Monitor },
+  { name: 'Snacks & Drinks', href: '/#menu', icon: Coffee },
+  { name: 'Contact & Map', href: '/#contact', icon: MapPin },
 ];
 
 const LINK_CLASS_NAME =
   'flex items-center gap-4 px-4 py-3 rounded-xl text-gray-300 hover:text-white hover:bg-[#E10600]/10 hover:border hover:border-[#E10600]/30 transition-all font-medium text-base group';
 
-export const MobileMenu = ({ isOpen, onClose, onOpenBooking }) => {
+export const MobileMenu = ({ isOpen, onClose, onOpenBooking, onOpenAuth }) => {
   return (
     <AnimatePresence>
       {isOpen && (
@@ -31,7 +31,7 @@ export const MobileMenu = ({ isOpen, onClose, onOpenBooking }) => {
             <div className="flex items-center gap-2">
               <span className="w-3 h-3 bg-[#E10600] rounded-full animate-pulse shadow-[0_0_10px_#E10600]"></span>
               <span className="font-heading font-extrabold text-xl tracking-wider text-white">
-                NEXUS <span className="text-[#E10600]">ARENA</span>
+                GAME <span className="text-[#E10600]">ARENA</span>
               </span>
             </div>
             <button
@@ -54,7 +54,7 @@ export const MobileMenu = ({ isOpen, onClose, onOpenBooking }) => {
                 </a>
               );
             })}
-            <MobileAccountLinks onClose={onClose} />
+            <MobileAccountLinks onClose={onClose} onOpenAuth={onOpenAuth} />
           </div>
 
           {/* Footer CTAs */}

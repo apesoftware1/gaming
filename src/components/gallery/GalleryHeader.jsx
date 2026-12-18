@@ -10,7 +10,7 @@ export const GalleryHeader = () => (
       ARENA <span className="text-[#E10600] text-glow-red">GALLERY</span>
     </h2>
     <p className="text-gray-400 text-sm sm:text-base leading-relaxed">
-      Take a visual tour inside NEXUS Gaming Arena. Check out our RGB rigs, PS5 lounges, barista coffee bar, and tournament crowds.
+      Take a visual tour inside Game Arena. Check out our RGB rigs, PS5 lounges, barista coffee bar, and tournament crowds.
     </p>
     <p className="text-[11px] text-gray-500 leading-relaxed">
       Images are illustrative stock photography and are not photographs of the venue.

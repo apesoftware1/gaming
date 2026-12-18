@@ -33,7 +33,7 @@ export const PricingSection = () => (
           </p>
         </div>
         <a
-          href="#contact"
+          href="/#contact"
           className="px-6 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-heading font-bold text-xs uppercase tracking-wider transition-all whitespace-nowrap"
         >
           ENQUIRE FOR GROUPS

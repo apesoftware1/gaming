@@ -12,7 +12,7 @@ const ProductImage = ({ product }) =>
   ) : (
     <div className="w-full h-full flex flex-col items-center justify-center gap-2 text-white/25">
       <UtensilsCrossed className="w-9 h-9" />
-      <span className="font-heading text-[10px] tracking-widest uppercase">NEXUS Café</span>
+      <span className="font-heading text-[10px] tracking-widest uppercase">Game Arena Café</span>
     </div>
   );
 

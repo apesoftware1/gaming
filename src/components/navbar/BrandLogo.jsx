@@ -12,11 +12,11 @@ export const BrandLogo = ({ onGoHome }) => (
       <Monitor className="w-5 h-5 text-[#E10600] group-hover:scale-110 transition-transform" />
       <span className="absolute -top-1 -right-1 w-2.5 h-2.5 bg-[#E10600] rounded-full animate-ping"></span>
     </div>
-    <div className="flex flex-col">
-      <span className="font-heading font-black text-xl tracking-wider text-white flex items-center gap-1 leading-none">
-        NEXUS <span className="text-[#E10600]">GAMING</span>
+    <div className="flex flex-col min-w-0">
+      <span className="font-heading font-black text-lg sm:text-xl tracking-wider text-white flex items-center gap-1 leading-none whitespace-nowrap">
+        GAME <span className="text-[#E10600]">ARENA</span>
       </span>
-      <span className="text-[10px] text-gray-400 tracking-widest font-semibold uppercase mt-1">
+      <span className="text-[9px] sm:text-[10px] text-gray-400 tracking-widest font-semibold uppercase mt-1 whitespace-nowrap">
         INTERNET CAFÉ & ESPORTS
       </span>
     </div>

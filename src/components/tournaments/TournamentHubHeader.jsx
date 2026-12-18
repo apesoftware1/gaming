@@ -22,7 +22,7 @@ export const TournamentHubHeader = ({ onBackToHome }) => (
         <span>OFFICIAL ESPORTS ARENA</span>
       </div>
       <h1 className="font-heading font-black text-4xl sm:text-5xl lg:text-6xl text-white uppercase tracking-tight">
-        NEXUS <span className="text-[#E10600] text-glow-red">TOURNAMENT HUB</span>
+        GAME ARENA <span className="text-[#E10600] text-glow-red">TOURNAMENT HUB</span>
       </h1>
       <p className="text-gray-400 text-sm sm:text-base leading-relaxed">
         Every tournament here is published by the venue and read live from our backend. Open one

@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { Bell, Receipt, ShieldCheck, Ticket, Trophy, UserRound } from 'lucide-react';
+import { Bell, LogIn, Receipt, ShieldCheck, Ticket, Trophy, UserRound } from 'lucide-react';
 import { useAuth } from '../../lib/auth/useAuth';
 import { canOpenStaffPortal } from '../../lib/staff/staffNav';
 import { isSuspended } from '../../lib/staff/staffAccess';
@@ -18,13 +18,28 @@ const ACCOUNT_LINKS = [
 ];
 
 /**
- * The signed-in entries of the mobile menu. The staff portal entry is appended only for an
- * authenticated, non-suspended account whose role can open at least one operations area, so a
- * customer never sees it and a suspended account is offered nothing.
+ * The session-dependent entries of the mobile menu. Mirrors the desktop account menu: an anonymous
+ * visitor is offered the sign-in entry, a signed-in account gets its pages plus the staff portal
+ * when its role can open one, and a suspended account is offered nothing.
  */
-export const MobileAccountLinks = ({ onClose }) => {
-  const { user } = useAuth();
-  const showStaffPortal = Boolean(user) && !isSuspended(user) && canOpenStaffPortal(user.role);
+export const MobileAccountLinks = ({ onClose, onOpenAuth }) => {
+  const { user, status } = useAuth();
+
+  if (!user) {
+    return (
+      <button
+        onClick={() => {
+          onClose();
+          onOpenAuth?.();
+        }}
+        disabled={status === 'loading'}
+        className={MOBILE_LINK_CLASS_NAME}
+      >
+        <LogIn className="w-5 h-5 text-[#E10600] group-hover:scale-110 transition-transform" />
+        <span>Sign in / Create account</span>
+      </button>
+    );
+  }
 
   return (
     <>
@@ -34,7 +49,7 @@ export const MobileAccountLinks = ({ onClose }) => {
           <span>{name}</span>
         </Link>
       ))}
-      {showStaffPortal && (
+      {!isSuspended(user) && canOpenStaffPortal(user.role) && (
         <Link href="/staff" onClick={onClose} className={MOBILE_LINK_CLASS_NAME}>
           <ShieldCheck className="w-5 h-5 text-[#E10600] group-hover:scale-110 transition-transform" />
           <span>Staff Portal</span>

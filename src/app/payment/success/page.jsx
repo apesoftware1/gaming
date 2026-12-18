@@ -1,6 +1,6 @@
 import { PaymentSuccessPoller } from '../../../components/payments/PaymentSuccessPoller';
 
-export const metadata = { title: 'Payment Successful | NEXUS' };
+export const metadata = { title: 'Payment Successful | Game Arena' };
 
 /**
  * The real status is fetched by the client component after the redirect, so this

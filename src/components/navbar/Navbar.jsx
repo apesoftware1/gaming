@@ -5,14 +5,14 @@ import { DesktopNav } from './DesktopNav';
 import { NavbarActions } from './NavbarActions';
 
 const NAV_ITEMS = [
-  { name: 'Home', href: '#hero', id: 'hero' },
-  { name: 'Why Us', href: '#why-us', id: 'why-us' },
-  { name: 'Stations', href: '#stations', id: 'stations' },
-  { name: 'Pricing', href: '#pricing', id: 'pricing' },
-  { name: 'Tournaments', href: '#tournaments', id: 'tournaments' },
-  { name: 'Gallery', href: '#gallery', id: 'gallery' },
-  { name: 'Snacks', href: '#menu', id: 'menu' },
-  { name: 'Contact', href: '#contact', id: 'contact' },
+  { name: 'Home', href: '/#hero', id: 'hero' },
+  { name: 'Why Us', href: '/#why-us', id: 'why-us' },
+  { name: 'Stations', href: '/#stations', id: 'stations' },
+  { name: 'Pricing', href: '/#pricing', id: 'pricing' },
+  { name: 'Tournaments', href: '/#tournaments', id: 'tournaments' },
+  { name: 'Gallery', href: '/#gallery', id: 'gallery' },
+  { name: 'Snacks', href: '/#menu', id: 'menu' },
+  { name: 'Contact', href: '/#contact', id: 'contact' },
 ];
 
 const SECTION_IDS = [
@@ -89,6 +89,7 @@ export const Navbar = ({
         isOpen={mobileMenuOpen}
         onClose={() => setMobileMenuOpen(false)}
         onOpenBooking={onOpenBooking}
+        onOpenAuth={onOpenAuth}
         activeSection={activeSection}
       />
     </>

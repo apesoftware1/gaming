@@ -7,7 +7,7 @@ import { LoginForm } from './LoginForm';
 import { RegisterForm } from './RegisterForm';
 
 const MODE_COPY = {
-  login: { eyebrow: 'PLAYER ACCESS', heading: 'WELCOME BACK', switchPrompt: 'New to NEXUS?', switchAction: 'Create an account' },
+  login: { eyebrow: 'PLAYER ACCESS', heading: 'WELCOME BACK', switchPrompt: 'New to Game Arena?', switchAction: 'Create an account' },
   register: { eyebrow: 'JOIN THE ARENA', heading: 'CREATE YOUR ACCOUNT', switchPrompt: 'Already registered?', switchAction: 'Sign in' },
 };
 

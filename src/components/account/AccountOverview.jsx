@@ -31,7 +31,7 @@ export const AccountOverview = ({ onRequireAuth }) => {
       return (
         <AccountSignInPrompt
           onRequireAuth={onRequireAuth}
-          message="Sign in to view and manage your NEXUS account."
+          message="Sign in to view and manage your Game Arena account."
         />
       );
     }

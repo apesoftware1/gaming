@@ -11,7 +11,7 @@ export default function PaymentLayout({ children }) {
       <Link href="/" className="inline-flex items-center gap-2 mb-10">
         <span className="w-3 h-3 bg-[#E10600] rounded-full animate-pulse shadow-[0_0_10px_#E10600]" />
         <span className="font-heading font-extrabold text-xl tracking-wider text-white">
-          NEXUS <span className="text-[#E10600]">ARENA</span>
+          GAME <span className="text-[#E10600]">ARENA</span>
         </span>
       </Link>
 
@@ -23,7 +23,7 @@ export default function PaymentLayout({ children }) {
         href="/"
         className="mt-8 text-xs text-gray-500 hover:text-white transition-colors font-heading font-bold tracking-widest uppercase"
       >
-        Back to NEXUS Arena
+        Back to Game Arena
       </Link>
     </main>
   );

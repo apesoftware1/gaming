@@ -51,7 +51,7 @@ export const StationRateCard = ({ type, rates, index = 0 }) => {
       </div>
 
       <a
-        href="#stations"
+        href="/#stations"
         className="w-full py-3.5 mt-8 rounded-xl font-heading font-black text-xs tracking-widest uppercase transition-all duration-300 flex items-center justify-center bg-white/10 hover:bg-white/20 text-white border border-white/10"
       >
         VIEW STATIONS

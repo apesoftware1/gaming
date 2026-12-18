@@ -1,5 +1,5 @@
 /**
- * Authoritative data shapes for the NEXUS venue, preserved from the original
+ * Authoritative data shapes for the Game Arena venue, preserved from the original
  * TypeScript module as JSDoc typedefs so JavaScript modules can reference them
  * for editor hints via `import('./types.js').GamingStation`.
  */

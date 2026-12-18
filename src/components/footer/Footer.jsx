@@ -4,20 +4,20 @@ import { FooterLinkColumn } from './FooterLinkColumn';
 import { FooterContactColumn } from './FooterContactColumn';
 
 const SERVICE_LINKS = [
-  { label: 'RTX 4090 Gaming PCs', href: '#stations' },
-  { label: 'PS5 & 4K OLED Lounge', href: '#stations' },
-  { label: 'Soundproof Streamer Pods', href: '#stations' },
-  { label: '10Gbps Ultra-Low Latency Fiber', href: '#why-us' },
-  { label: 'Color Printing & Scanning', href: '#why-us' },
+  { label: 'RTX 4090 Gaming PCs', href: '/#stations' },
+  { label: 'PS5 & 4K OLED Lounge', href: '/#stations' },
+  { label: 'Soundproof Streamer Pods', href: '/#stations' },
+  { label: '10Gbps Ultra-Low Latency Fiber', href: '/#why-us' },
+  { label: 'Color Printing & Scanning', href: '/#why-us' },
 ];
 
 const QUICK_LINKS = [
-  { label: 'Home', href: '#hero' },
-  { label: 'Why Choose Us', href: '#why-us' },
-  { label: 'Pricing & Passes', href: '#pricing' },
-  { label: 'Weekend Tournaments', href: '#tournaments' },
-  { label: 'Photo Gallery', href: '#gallery' },
-  { label: 'FAQ', href: '#faq' },
+  { label: 'Home', href: '/#hero' },
+  { label: 'Why Choose Us', href: '/#why-us' },
+  { label: 'Pricing & Passes', href: '/#pricing' },
+  { label: 'Weekend Tournaments', href: '/#tournaments' },
+  { label: 'Photo Gallery', href: '/#gallery' },
+  { label: 'FAQ', href: '/#faq' },
 ];
 
 export const Footer = () => {
@@ -36,7 +36,7 @@ export const Footer = () => {
         </div>
 
         <div className="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-          <p>© 2026 NEXUS Internet Café & Gaming Arena. All rights reserved.</p>
+          <p>© 2026 Game Arena Internet Café & Gaming. All rights reserved.</p>
 
           <button
             onClick={scrollToTop}

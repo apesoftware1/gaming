@@ -27,7 +27,7 @@ export const HeroCallToAction = ({ onOpenBooking }) => (
       </button>
 
       <a
-        href="#pricing"
+        href="/#pricing"
         className="px-8 py-4 bg-[#171717]/80 hover:bg-white/10 text-white border border-white/20 hover:border-white/50 font-heading font-bold text-sm tracking-widest uppercase rounded-xl backdrop-blur-md transition-all duration-300 flex items-center gap-2 hover:scale-105"
       >
         <Tag className="w-4 h-4 text-[#E10600]" />

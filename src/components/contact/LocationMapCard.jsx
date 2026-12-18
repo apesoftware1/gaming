@@ -24,7 +24,7 @@ export const LocationMapCard = () => (
       </div>
       <div className="px-4 py-2 rounded-xl bg-black/90 border border-[#E10600] backdrop-blur-md text-center shadow-2xl">
         <span className="font-heading font-black text-white text-xs uppercase tracking-wider block">
-          NEXUS ARENA FLAGSHIP
+          GAME ARENA FLAGSHIP
         </span>
         <span className="text-[10px] text-gray-400">142 Cyber Square, JHB</span>
       </div>
@@ -33,7 +33,7 @@ export const LocationMapCard = () => (
     <div className="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-[#171717]/90 border border-white/10 backdrop-blur-md flex flex-col sm:flex-row items-center justify-between gap-4">
       <div className="text-xs space-y-1">
         <span className="font-heading font-black text-white uppercase tracking-wider block">
-          NEXUS GAMING ARENA
+          GAME ARENA
         </span>
         <p className="text-gray-300">Open the map for directions and nearby routes.</p>
       </div>

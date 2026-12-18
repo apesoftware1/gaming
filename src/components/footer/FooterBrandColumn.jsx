@@ -4,12 +4,12 @@ import { Monitor } from 'lucide-react';
 // links rather than rendering placeholders that lead nowhere.
 export const FooterBrandColumn = () => (
   <div className="space-y-4">
-    <a href="#hero" className="flex items-center gap-3">
+    <a href="/#hero" className="flex items-center gap-3">
       <div className="w-10 h-10 rounded-xl bg-[#171717] border border-[#E10600]/40 flex items-center justify-center text-[#E10600]">
         <Monitor className="w-5 h-5" />
       </div>
       <span className="font-heading font-black text-xl tracking-wider text-white">
-        NEXUS <span className="text-[#E10600]">GAMING</span>
+        GAME <span className="text-[#E10600]">ARENA</span>
       </span>
     </a>
     <p className="text-xs text-gray-400 leading-relaxed">

@@ -5,7 +5,7 @@ import { MessageSquare, MessageCircle, Phone, Mail, AlertTriangle } from 'lucide
 // channels only, and never reports that a message was sent. The channel values mirror the
 // details already shown by ContactInfoCards and FloatingWhatsApp.
 const WHATSAPP_URL =
-  'https://wa.me/27820004263?text=Hi%20NEXUS%2C%20I%20have%20an%20enquiry';
+  'https://wa.me/27820004263?text=Hi%20Game%20Arena%2C%20I%20have%20an%20enquiry';
 
 const CONTACT_CHANNELS = [
   {

@@ -1,4 +1,4 @@
-import { Menu, Calendar, Sparkles, LogIn } from 'lucide-react';
+import { Menu, Calendar, Sparkles } from 'lucide-react';
 import { AccountMenu } from '../auth/AccountMenu';
 
 export const NavbarActions = ({ onOpenBooking, onOpenMobileMenu, onOpenAuth }) => (
@@ -16,29 +16,13 @@ export const NavbarActions = ({ onOpenBooking, onOpenMobileMenu, onOpenAuth }) =
       </button>
     </div>
 
-    {/* Mobile Action & Hamburger */}
-    <div className="flex items-center gap-2 lg:hidden shrink-0">
-      <button
-        onClick={onOpenAuth}
-        aria-label="Sign in"
-        className="p-2 rounded-xl bg-[#171717] border border-white/10 text-gray-300 hover:text-white hover:border-[#E10600] transition-colors"
-      >
-        <LogIn className="w-5 h-5" />
-      </button>
-      <button
-        onClick={onOpenBooking}
-        className="px-4 py-2 bg-[#E10600] text-white font-heading font-black text-xs tracking-wider uppercase rounded-lg shadow-[0_0_10px_rgba(225,6,0,0.4)] flex items-center gap-1.5"
-      >
-        <Calendar className="w-3.5 h-3.5 text-white" />
-        <span>BOOK</span>
-      </button>
-      <button
-        onClick={onOpenMobileMenu}
-        className="p-2 rounded-xl bg-[#171717] border border-white/10 text-gray-300 hover:text-white hover:border-[#E10600] transition-colors"
-        aria-label="Open mobile menu"
-      >
-        <Menu className="w-6 h-6" />
-      </button>
-    </div>
+    {/* Mobile Hamburger — single control; booking and sign-in live in the drawer */}
+    <button
+      onClick={onOpenMobileMenu}
+      aria-label="Open menu"
+      className="lg:hidden p-2.5 rounded-xl bg-[#171717] border border-white/10 text-gray-200 hover:text-white hover:border-[#E10600] transition-colors shrink-0"
+    >
+      <Menu className="w-6 h-6" />
+    </button>
   </>
 );
